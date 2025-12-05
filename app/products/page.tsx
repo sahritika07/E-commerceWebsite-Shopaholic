@@ -27,6 +27,7 @@ export default function ProductsPage() {
     };
     load();
   }, []);
+  
 
   useEffect(() => {
     if (!search.trim()) {
